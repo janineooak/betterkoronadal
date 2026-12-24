@@ -22,6 +22,10 @@ pages:
     slug: 'how-to-get-a-barangay-clearance'
     subcategory: 'Guides'
     description: 'The basic steps and requirements for securing a barangay clearance, often the first step for many transactions.'
+  - name: 'How to Register for the Citizen Portal'
+    slug: 'how-to-register-for-the-citizen-portal'
+    subcategory: 'Guides'
+    description: "How to register for the city's E-Governance Profiling Automation (EPA) System, online or at the Community Affairs Office."
   - name: 'City Ordinances of Koronadal'
     slug: 'city-ordinances'
     subcategory: 'Regulations'

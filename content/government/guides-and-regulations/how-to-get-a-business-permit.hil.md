@@ -49,6 +49,14 @@ Para sa **renewal**, kinaandan nga magakinahanglan ka man sang:
 
 ---
 
+## Online nga Opsyon
+
+Ang website sang dakbanwa (koronadal.gov.ph) may link sa isa ka online business registration portal sa https://koronadalcityportal.com/login. Pamatud-i sa BPLO kon diin nga mga tikang ang mahimo mo himuon online.
+
+Ginhalinan: banner sa homepage sang koronadal.gov.ph (ginsusi sang 24 Disyembre 2026).
+
+---
+
 ## Mga Bayad kag Timeline
 
 Ang mga bayad sang business permit nasandig sa imo linya sang negosyo, kapitalisasyon, gross sales/receipts, kag angay nga mga regulatory fees (sunog, sanitary, basura, kag iban pa), gani nagakabaylo ang kantidad — pamatud-i ang eksakto nga pagtimbang sa BPLO ukon City Treasurer's Office. Ang mga renewal kinaandan nga ginaproseso sa Enero kada tuig; ang pag-aplay ukon pag-renew sing temprano nagabulig sa imo nga malikawan ang mga multa kag malaba nga pila. Ang oras sang proseso nagasandig sa pagkakompleto sang imo mga dokumento kag mga iskedyul sang inspeksyon.

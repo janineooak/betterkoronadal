@@ -49,6 +49,14 @@ For **renewal**, you will typically also need:
 
 ---
 
+## Online Option
+
+The city's website (koronadal.gov.ph) links to an online business registration portal at https://koronadalcityportal.com/login. Confirm with the BPLO which steps you can do online.
+
+Source: koronadal.gov.ph homepage banner (checked 24 December 2026).
+
+---
+
 ## Fees and Timeline
 
 Business permit fees depend on your line of business, capitalization, gross sales/receipts, and applicable regulatory fees (fire, sanitary, garbage, etc.), so amounts vary — confirm the exact assessment with the BPLO or City Treasurer's Office. Renewals are generally processed in January each year; applying or renewing early helps you avoid penalties and long queues. Processing time depends on completeness of your documents and inspection schedules.
